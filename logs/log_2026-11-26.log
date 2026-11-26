@@ -1,0 +1,58 @@
+2026-11-26 14:41:31,025 - INFO - CONFIG INITIALIZED
+2026-11-26 14:41:31,025 - INFO - TAVILY TOO ALL SET
+2026-11-26 14:41:31,663 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-26 14:41:41,899 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-26 14:41:41,904 - INFO - AGENT SUCCESSFUL
+2026-11-26 14:42:20,954 - INFO - Travel Planner Initialized
+2026-11-26 14:44:44,055 - INFO - CONFIG INITIALIZED
+2026-11-26 14:44:44,056 - INFO - TAVILY TOO ALL SET
+2026-11-26 14:44:45,026 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-26 14:44:51,340 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-26 14:44:51,344 - INFO - AGENT SUCCESSFUL
+2026-11-26 15:05:19,551 - INFO - CONFIG INITIALIZED
+2026-11-26 15:05:19,552 - INFO - TAVILY TOO ALL SET
+2026-11-26 15:05:20,511 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-26 15:05:21,606 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-26 15:05:22,789 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-26 15:05:23,177 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-11-26 15:05:23,177 - INFO - Retrying request to /openai/v1/chat/completions in 32.000000 seconds
+2026-11-26 15:05:56,085 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-26 15:05:56,460 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 413 Payload Too Large"
+2026-11-26 15:34:07,043 - INFO - CONFIG INITIALIZED
+2026-11-26 15:34:07,043 - INFO - TAVILY TOO ALL SET
+2026-11-26 15:34:07,934 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-26 15:34:16,774 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-26 15:34:16,777 - INFO - AGENT SUCCESSFUL
+2026-11-26 15:37:04,830 - INFO - CONFIG INITIALIZED
+2026-11-26 15:37:04,830 - INFO - TAVILY TOO ALL SET
+2026-11-26 15:37:05,753 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-26 15:37:09,314 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-26 15:37:11,510 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-11-26 15:37:11,510 - INFO - Retrying request to /openai/v1/chat/completions in 15.000000 seconds
+2026-11-26 15:37:34,648 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-26 15:37:34,651 - INFO - AGENT SUCCESSFUL
+2026-11-26 15:41:18,965 - INFO - CONFIG INITIALIZED
+2026-11-26 15:41:18,965 - INFO - TAVILY TOO ALL SET
+2026-11-26 15:41:19,534 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-26 15:41:28,370 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-26 15:41:28,374 - INFO - AGENT SUCCESSFUL
+2026-11-26 15:45:52,439 - INFO - CONFIG INITIALIZED
+2026-11-26 15:45:52,439 - INFO - TAVILY TOO ALL SET
+2026-11-26 15:45:53,105 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-26 15:46:00,312 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-26 15:46:00,314 - INFO - AGENT SUCCESSFUL
+2026-11-26 15:46:57,510 - INFO - CONFIG INITIALIZED
+2026-11-26 15:46:57,510 - INFO - TAVILY TOO ALL SET
+2026-11-26 15:46:58,244 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-26 15:47:10,654 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-26 15:47:10,657 - INFO - AGENT SUCCESSFUL
+2026-11-26 15:47:31,363 - INFO - TravelPlanner initialized
+2026-11-26 15:47:32,002 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-26 15:47:44,469 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-26 15:47:44,478 - INFO - RESPONSE GENERATED
+2026-11-26 15:59:53,747 - INFO - CONFIG INITIALIZED
+2026-11-26 15:59:53,747 - INFO - TAVILY TOO ALL SET
+2026-11-26 15:59:54,287 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-26 15:59:57,767 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-26 16:00:07,132 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-26 16:00:07,135 - INFO - AGENT SUCCESSFUL
