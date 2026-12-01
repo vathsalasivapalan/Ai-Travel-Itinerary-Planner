@@ -1,0 +1,30 @@
+2026-11-29 10:06:16,558 - INFO - CONFIG INITIALIZED
+2026-11-29 10:06:16,559 - INFO - TAVILY TOO ALL SET
+2026-11-29 10:06:17,517 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 10:06:24,924 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 10:06:24,927 - INFO - AGENT SUCCESSFUL
+2026-11-29 10:06:47,162 - INFO - TravelPlanner initialized
+2026-11-29 10:06:47,875 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 10:06:51,533 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 10:07:00,265 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 10:07:00,267 - INFO - Itinerary generated for dubai
+2026-11-29 10:07:25,634 - INFO - TravelPlanner initialized
+2026-11-29 10:07:26,216 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 10:07:29,773 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 10:07:29,967 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-11-29 10:07:29,968 - INFO - Retrying request to /openai/v1/chat/completions in 27.000000 seconds
+2026-11-29 10:07:58,534 - INFO - TravelPlanner initialized
+2026-11-29 10:07:58,629 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-11-29 10:07:58,629 - INFO - Retrying request to /openai/v1/chat/completions in 23.000000 seconds
+2026-11-29 10:08:03,549 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 10:08:03,551 - INFO - Itinerary generated for dubai
+2026-11-29 10:08:11,384 - INFO - TravelPlanner initialized
+2026-11-29 10:08:11,474 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-11-29 10:08:11,474 - INFO - Retrying request to /openai/v1/chat/completions in 11.000000 seconds
+2026-11-29 10:08:21,676 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-11-29 10:08:21,676 - INFO - Retrying request to /openai/v1/chat/completions in 1.000000 seconds
+2026-11-29 10:08:22,722 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-11-29 10:08:22,722 - ERROR - Planner error: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01k5pb98kxepps2q6q3wd4pm69` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7914, Requested 3414. Please try again in 24.959999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}
+2026-11-29 10:08:22,986 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 10:08:32,169 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 10:08:32,172 - INFO - Itinerary generated for dubai
